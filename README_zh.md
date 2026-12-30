@@ -50,18 +50,20 @@ datapulse/
 ├── .github/
 │   ├── workflows/ci.yml        # 多平台 CI（Ubuntu + Windows）
 │   └── ISSUE_TEMPLATE/         # Issue 模板
+├── AGENTS.md                   # 项目级 Agent 规范与 API 备忘
 ├── ARCHITECTURE.md             # 架构设计说明
-└── CONTRIBUTING.md             # 贡献指南
+├── CONTRIBUTING.md             # 贡献指南
+└── ROADMAP.md                  # 后续迭代路线图与交接清单
 ```
 
 ## 路线图
 
-- [ ] 异步运行时与原生 **PostgreSQL**、**MySQL / MariaDB** 驱动
-- [ ] 基于 `tree-sitter` 的容错增量解析与独立 **SQL LSP**
-- [ ] 多标签 SQL 编辑器、查询历史与连接配置持久化
-- [ ] 结果集行内编辑、筛选与 CSV/JSON 导出
-- [ ] SSH 隧道与 TLS 连接支持
-- [ ] 可选 CJK 字体加载与界面国际化
+完整的分阶段规划、技术选型建议与新会话交接清单见 [ROADMAP.md](ROADMAP.md)。
+
+- [ ] **阶段 1**：异步查询执行（`tokio` + 通道）与慢查询取消
+- [ ] **阶段 2**：原生 **PostgreSQL**、**MySQL / MariaDB** 驱动与连接管理
+- [ ] **阶段 3**：基于 `tree-sitter` 的容错增量解析、别名级补全与独立 **SQL LSP**
+- [ ] **阶段 4**：多标签工作区、查询历史、行内编辑、CSV/JSON 导出、SSH 隧道与可选 CJK 字体加载
 
 ## 参与贡献
 

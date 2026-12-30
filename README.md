@@ -50,18 +50,20 @@ datapulse/
 ├── .github/
 │   ├── workflows/ci.yml        # Multi-OS CI (Ubuntu + Windows)
 │   └── ISSUE_TEMPLATE/         # Bug report & feature request templates
+├── AGENTS.md                   # Project-local agent & API notes
 ├── ARCHITECTURE.md             # Design decisions & crate boundaries
-└── CONTRIBUTING.md             # Contributor guide
+├── CONTRIBUTING.md             # Contributor guide
+└── ROADMAP.md                  # Prioritized next steps & handoff checklist
 ```
 
 ## Roadmap
 
-- [ ] Asynchronous runtime & native drivers for **PostgreSQL** and **MySQL / MariaDB**
-- [ ] Fault-tolerant SQL parsing (`tree-sitter`) and a standalone **SQL LSP** for IDE-grade completion
-- [ ] Multi-tab SQL workspace with query history and saved connections
-- [ ] Inline row editing, filtering, and CSV/JSON export
-- [ ] SSH tunneling and TLS configuration
-- [ ] Optional CJK font loading for localized UI and data display
+See [ROADMAP.md](ROADMAP.md) for the detailed phased plan, technical decisions, and session handoff checklist.
+
+- [ ] **Phase 1:** Asynchronous query execution (`tokio` + channels) & cancellable runner
+- [ ] **Phase 2:** Native **PostgreSQL** and **MySQL / MariaDB** drivers & connection manager
+- [ ] **Phase 3:** Fault-tolerant SQL parsing (`tree-sitter`), alias-aware completion & standalone **SQL LSP**
+- [ ] **Phase 4:** Multi-tab workspace, query history, inline row editing, CSV/JSON export, SSH tunneling, and optional CJK font loading
 
 ## Contributing
 
