@@ -1,0 +1,20 @@
+# Rust / Cargo
+/target
+**/*.rs.bk
+
+# SQLite temporary files
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo

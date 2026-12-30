@@ -1,0 +1,22 @@
+[package]
+name = "datapulse-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Native egui desktop frontend for DataPulse"
+
+[[bin]]
+name = "datapulse"
+path = "src/main.rs"
+
+[dependencies]
+eframe.workspace = true
+egui.workspace = true
+egui_extras.workspace = true
+datapulse-core.workspace = true
+datapulse-sql.workspace = true
+rfd.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

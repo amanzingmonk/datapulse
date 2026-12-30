@@ -1,0 +1,29 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/datapulse-core",
+    "crates/datapulse-sql",
+    "crates/datapulse-app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["amanzingmonk"]
+repository = "https://github.com/amanzingmonk/datapulse"
+description = "A lightweight, native Rust + egui open-source database client"
+
+[workspace.dependencies]
+eframe = "0.38.1"
+egui = "0.38.1"
+egui_extras = "0.38.1"
+rusqlite = { version = "0.44.0", features = ["bundled", "column_decltype"] }
+sqlparser = "0.64.0"
+serde = { version = "1.0.230", features = ["derive"] }
+thiserror = "2.0.27"
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
+rfd = "0.18.0"
+datapulse-core = { path = "crates/datapulse-core" }
+datapulse-sql = { path = "crates/datapulse-sql" }

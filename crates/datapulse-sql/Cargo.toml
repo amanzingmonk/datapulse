@@ -1,0 +1,12 @@
+[package]
+name = "datapulse-sql"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "SQL parsing, diagnostics, and schema-aware completion for DataPulse"
+
+[dependencies]
+sqlparser.workspace = true
+datapulse-core.workspace = true
